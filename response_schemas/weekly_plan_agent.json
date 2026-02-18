@@ -1,0 +1,33 @@
+{
+  "agent_name": "Weekly Plan Agent",
+  "agent_id": "699599443e14d1dede75f369",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "weekly_overview": { "type": "string" },
+      "days": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "day_number": { "type": "number" },
+            "day_name": { "type": "string" },
+            "focus_area": { "type": "string" },
+            "assigned_micro_goals": { "type": "array", "items": { "type": "string" } },
+            "time_allocation": { "type": "string" },
+            "nudge_triggers": { "type": "array", "items": { "type": "string" } },
+            "notes": { "type": "string" }
+          },
+          "required": ["day_number", "day_name", "focus_area", "assigned_micro_goals", "time_allocation", "nudge_triggers", "notes"],
+          "additionalProperties": false
+        }
+      },
+      "sustainability_tips": { "type": "string" }
+    },
+    "required": ["weekly_overview", "days", "sustainability_tips"],
+    "additionalProperties": false
+  }
+}

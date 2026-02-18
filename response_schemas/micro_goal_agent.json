@@ -1,0 +1,32 @@
+{
+  "agent_name": "Micro-Goal Agent",
+  "agent_id": "69959943fb431181b8a336c1",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "micro_goals": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": { "type": "number" },
+            "title": { "type": "string" },
+            "description": { "type": "string" },
+            "estimated_duration": { "type": "string" },
+            "deadline_day": { "type": "string" },
+            "category": { "type": "string" },
+            "connection_to_main_goal": { "type": "string" }
+          },
+          "required": ["id", "title", "description", "estimated_duration", "deadline_day", "category", "connection_to_main_goal"],
+          "additionalProperties": false
+        }
+      },
+      "summary": { "type": "string" }
+    },
+    "required": ["micro_goals", "summary"],
+    "additionalProperties": false
+  }
+}

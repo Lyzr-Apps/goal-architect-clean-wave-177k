@@ -1,0 +1,140 @@
+{
+  "agent_name": "Goal Architect Manager",
+  "agent_id": "6995995ef55ddf0ca0a37ecf",
+  "description": "Coordinates four specialized sub-agents to produce a unified goal plan. Routes user goal context to each sub-agent, aggregates micro-goals, nudges, weekly plan, and supporter recommendations into one cohesive output.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "goal_summary": "string",
+    "micro_goals": [
+      {
+        "id": "number",
+        "title": "string",
+        "description": "string",
+        "estimated_duration": "string",
+        "deadline_day": "string",
+        "category": "string",
+        "connection_to_main_goal": "string"
+      }
+    ],
+    "nudges": [
+      {
+        "id": "number",
+        "title": "string",
+        "nudge_text": "string",
+        "science_behind_it": "string",
+        "implementation_tip": "string",
+        "deploy_timing": "string",
+        "technique_type": "string"
+      }
+    ],
+    "weekly_plan": {
+      "weekly_overview": "string",
+      "days": [
+        {
+          "day_number": "number",
+          "day_name": "string",
+          "focus_area": "string",
+          "assigned_micro_goals": [
+            "string"
+          ],
+          "time_allocation": "string",
+          "nudge_triggers": [
+            "string"
+          ],
+          "notes": "string"
+        }
+      ],
+      "sustainability_tips": "string"
+    },
+    "supporter_playbook": {
+      "supporters": [
+        {
+          "name": "string",
+          "relationship": "string",
+          "check_in_focus": "string",
+          "check_in_frequency": "string",
+          "suggested_messages": [
+            "string"
+          ],
+          "dos": [
+            "string"
+          ],
+          "donts": [
+            "string"
+          ],
+          "celebration_tips": "string",
+          "setback_guidance": "string"
+        }
+      ],
+      "general_tips": "string"
+    }
+  },
+  "example_response": {
+    "goal_summary": "sample string",
+    "micro_goals": [
+      {
+        "id": 0,
+        "title": "sample string",
+        "description": "sample string",
+        "estimated_duration": "sample string",
+        "deadline_day": "sample string",
+        "category": "sample string",
+        "connection_to_main_goal": "sample string"
+      }
+    ],
+    "nudges": [
+      {
+        "id": 0,
+        "title": "sample string",
+        "nudge_text": "sample string",
+        "science_behind_it": "sample string",
+        "implementation_tip": "sample string",
+        "deploy_timing": "sample string",
+        "technique_type": "sample string"
+      }
+    ],
+    "weekly_plan": {
+      "weekly_overview": "sample string",
+      "days": [
+        {
+          "day_number": 0,
+          "day_name": "sample string",
+          "focus_area": "sample string",
+          "assigned_micro_goals": [
+            "sample string"
+          ],
+          "time_allocation": "sample string",
+          "nudge_triggers": [
+            "sample string"
+          ],
+          "notes": "sample string"
+        }
+      ],
+      "sustainability_tips": "sample string"
+    },
+    "supporter_playbook": {
+      "supporters": [
+        {
+          "name": "sample string",
+          "relationship": "sample string",
+          "check_in_focus": "sample string",
+          "check_in_frequency": "sample string",
+          "suggested_messages": [
+            "sample string"
+          ],
+          "dos": [
+            "sample string"
+          ],
+          "donts": [
+            "sample string"
+          ],
+          "celebration_tips": "sample string",
+          "setback_guidance": "sample string"
+        }
+      ],
+      "general_tips": "sample string"
+    }
+  }
+}

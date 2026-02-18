@@ -1,0 +1,24 @@
+{
+  "agents": {
+    "goal_architect_manager": {
+      "agent_id": "6995995ef55ddf0ca0a37ecf",
+      "type": "manager"
+    },
+    "micro_goal_agent": {
+      "agent_id": "69959943fb431181b8a336c1",
+      "type": "sub-agent"
+    },
+    "behavioral_nudge_agent": {
+      "agent_id": "6995994334d23932693a7fea",
+      "type": "sub-agent"
+    },
+    "weekly_plan_agent": {
+      "agent_id": "699599443e14d1dede75f369",
+      "type": "sub-agent"
+    },
+    "supporter_alignment_agent": {
+      "agent_id": "699599440011f1752bbed0dc",
+      "type": "sub-agent"
+    }
+  }
+}

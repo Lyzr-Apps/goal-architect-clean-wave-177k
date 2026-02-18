@@ -1,0 +1,102 @@
+{
+  "agent_name": "Goal Architect Manager",
+  "agent_id": "6995995ef55ddf0ca0a37ecf",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "goal_summary": { "type": "string" },
+      "micro_goals": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": { "type": "number" },
+            "title": { "type": "string" },
+            "description": { "type": "string" },
+            "estimated_duration": { "type": "string" },
+            "deadline_day": { "type": "string" },
+            "category": { "type": "string" },
+            "connection_to_main_goal": { "type": "string" }
+          },
+          "required": ["id", "title", "description", "estimated_duration", "deadline_day", "category", "connection_to_main_goal"],
+          "additionalProperties": false
+        }
+      },
+      "nudges": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": { "type": "number" },
+            "title": { "type": "string" },
+            "nudge_text": { "type": "string" },
+            "science_behind_it": { "type": "string" },
+            "implementation_tip": { "type": "string" },
+            "deploy_timing": { "type": "string" },
+            "technique_type": { "type": "string" }
+          },
+          "required": ["id", "title", "nudge_text", "science_behind_it", "implementation_tip", "deploy_timing", "technique_type"],
+          "additionalProperties": false
+        }
+      },
+      "weekly_plan": {
+        "type": "object",
+        "properties": {
+          "weekly_overview": { "type": "string" },
+          "days": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "day_number": { "type": "number" },
+                "day_name": { "type": "string" },
+                "focus_area": { "type": "string" },
+                "assigned_micro_goals": { "type": "array", "items": { "type": "string" } },
+                "time_allocation": { "type": "string" },
+                "nudge_triggers": { "type": "array", "items": { "type": "string" } },
+                "notes": { "type": "string" }
+              },
+              "required": ["day_number", "day_name", "focus_area", "assigned_micro_goals", "time_allocation", "nudge_triggers", "notes"],
+              "additionalProperties": false
+            }
+          },
+          "sustainability_tips": { "type": "string" }
+        },
+        "required": ["weekly_overview", "days", "sustainability_tips"],
+        "additionalProperties": false
+      },
+      "supporter_playbook": {
+        "type": "object",
+        "properties": {
+          "supporters": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": { "type": "string" },
+                "relationship": { "type": "string" },
+                "check_in_focus": { "type": "string" },
+                "check_in_frequency": { "type": "string" },
+                "suggested_messages": { "type": "array", "items": { "type": "string" } },
+                "dos": { "type": "array", "items": { "type": "string" } },
+                "donts": { "type": "array", "items": { "type": "string" } },
+                "celebration_tips": { "type": "string" },
+                "setback_guidance": { "type": "string" }
+              },
+              "required": ["name", "relationship", "check_in_focus", "check_in_frequency", "suggested_messages", "dos", "donts", "celebration_tips", "setback_guidance"],
+              "additionalProperties": false
+            }
+          },
+          "general_tips": { "type": "string" }
+        },
+        "required": ["supporters", "general_tips"],
+        "additionalProperties": false
+      }
+    },
+    "required": ["goal_summary", "micro_goals", "nudges", "weekly_plan", "supporter_playbook"],
+    "additionalProperties": false
+  }
+}

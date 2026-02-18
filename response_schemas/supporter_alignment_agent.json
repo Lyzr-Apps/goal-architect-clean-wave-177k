@@ -1,0 +1,34 @@
+{
+  "agent_name": "Supporter Alignment Agent",
+  "agent_id": "699599440011f1752bbed0dc",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "supporters": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "name": { "type": "string" },
+            "relationship": { "type": "string" },
+            "check_in_focus": { "type": "string" },
+            "check_in_frequency": { "type": "string" },
+            "suggested_messages": { "type": "array", "items": { "type": "string" } },
+            "dos": { "type": "array", "items": { "type": "string" } },
+            "donts": { "type": "array", "items": { "type": "string" } },
+            "celebration_tips": { "type": "string" },
+            "setback_guidance": { "type": "string" }
+          },
+          "required": ["name", "relationship", "check_in_focus", "check_in_frequency", "suggested_messages", "dos", "donts", "celebration_tips", "setback_guidance"],
+          "additionalProperties": false
+        }
+      },
+      "general_tips": { "type": "string" }
+    },
+    "required": ["supporters", "general_tips"],
+    "additionalProperties": false
+  }
+}

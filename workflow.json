@@ -1,0 +1,62 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Goal Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Goal Architect Manager",
+      "nodeCategory": "agent",
+      "agent_id": "6995995ef55ddf0ca0a37ecf"
+    },
+    {
+      "id": "micro_goal_agent",
+      "type": "Agent",
+      "label": "Micro-Goal Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69959943fb431181b8a336c1"
+    },
+    {
+      "id": "nudge_agent",
+      "type": "Agent",
+      "label": "Behavioral Nudge Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6995994334d23932693a7fea"
+    },
+    {
+      "id": "weekly_plan_agent",
+      "type": "Agent",
+      "label": "Weekly Plan Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699599443e14d1dede75f369"
+    },
+    {
+      "id": "supporter_agent",
+      "type": "Agent",
+      "label": "Supporter Alignment Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699599440011f1752bbed0dc"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Unified Goal Plan",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "micro_goal_agent" },
+    { "source": "manager_agent", "target": "nudge_agent" },
+    { "source": "manager_agent", "target": "weekly_plan_agent" },
+    { "source": "manager_agent", "target": "supporter_agent" },
+    { "source": "micro_goal_agent", "target": "output_node" },
+    { "source": "nudge_agent", "target": "output_node" },
+    { "source": "weekly_plan_agent", "target": "output_node" },
+    { "source": "supporter_agent", "target": "output_node" }
+  ]
+}
